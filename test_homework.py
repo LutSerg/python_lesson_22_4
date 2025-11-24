@@ -1,5 +1,7 @@
 from math import pi
 import random
+from random import randint
+
 
 def test_greeting():
     """
@@ -60,18 +62,7 @@ def test_random_list():
     """
     # TODO создайте список
 
-    l = [
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-        random.randint(1, 100),
-    ]
+    l = [randint(1, 100) for l in range(10)]
 
     print(l)
     l.sort()
@@ -105,7 +96,7 @@ def test_dicts():
     second = [1, 2, 3, 4, 5]
     # TODO создайте словарь
 
-    d = {first: second for first, second in zip(first, second)}
+    d = dict(zip(first, second))
 
     print(d)
 
